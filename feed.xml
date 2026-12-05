@@ -7,7 +7,7 @@
     <atom:link href="https://github.com/RssFeedly/Olimpia-goles" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 00:44:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:09:00 +0000</lastBuildDate>
     <item>
       <title>Sportivo Luqueño 1-2 Olimpia | Fecha 21 | Torneo Clausura 2026</title>
       <link>https://www.youtube.com/watch?v=BsVTNPV7Mps</link>
@@ -18,6 +18,19 @@
 #ClausuraAPF2026</description>
       <guid isPermaLink="false">yt:video:BsVTNPV7Mps</guid>
       <pubDate>Sat, 28 Nov 2026 01:28:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Olimpia 3-1 Sportivo San Lorenzo | Fecha 22 | Torneo Clausura 2026</title>
+      <link>https://www.youtube.com/watch?v=0DRL2J9bEWU</link>
+      <description>¡LLEGÓ AL OBJETIVO!
+
+⚪⚫Con goles de Juan Fernando Alfaro y un doblete de Gabriel Ávalos, Olimpia lo dio vuelta, derrotó 3-1 a Sportivo San Lorenzo en el Defensores del Chaco y llegó a los 100 puntos en la tabla anual.
+
+⚽José Barrios había puesto en ventaja al Rayadito.
+
+#ClausuraAPF2026</description>
+      <guid isPermaLink="false">yt:video:0DRL2J9bEWU</guid>
+      <pubDate>Sat, 05 Dec 2026 00:16:44 +0000</pubDate>
     </item>
   </channel>
 </rss>
